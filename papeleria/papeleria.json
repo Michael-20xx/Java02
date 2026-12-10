@@ -1,0 +1,25 @@
+[
+    {
+    "codigo": "CUA-01",
+    "nombre": "Cuaderno Universitario 100 hojas",
+    "marca": "Norma",
+    "cantidad": 35,
+    "precio": 2.00
+    },
+
+    {
+    "codigo": "LAP-01",
+    "nombre": "Lapiz Grafito HB",
+    "marca": "Bic",
+    "cantidad": 80,
+    "precio": 0.50
+    },
+
+    {
+    "codigo": "HOJ-01",
+    "nombre": "Resma Papel Bond A4",
+    "marca": "Report",
+    "cantidad": 18,
+    "precio": 4.80
+    }
+]

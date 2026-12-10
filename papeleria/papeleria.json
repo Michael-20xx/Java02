@@ -1,25 +1,72 @@
 [
-    {
+  {
     "codigo": "CUA-01",
     "nombre": "Cuaderno Universitario 100 hojas",
     "marca": "Norma",
     "cantidad": 35,
-    "precio": 2.00
-    },
-
-    {
+    "precio": 2.50
+  },
+  {
+    "codigo": "CUA-02",
+    "nombre": "Cuaderno Universitario 200 hojas",
+    "marca": "Norma",
+    "cantidad": 20,
+    "precio": 3.50
+  },
+  {
+    "codigo": "ESF-01",
+    "nombre": "Esfero Azul",
+    "marca": "BIC",
+    "cantidad": 120,
+    "precio": 0.35
+  },
+  {
     "codigo": "LAP-01",
-    "nombre": "Lapiz Grafito HB",
-    "marca": "Bic",
+    "nombre": "Lápiz HB",
+    "marca": "Castell",
     "cantidad": 80,
     "precio": 0.50
-    },
-
-    {
-    "codigo": "HOJ-01",
-    "nombre": "Resma Papel Bond A4",
-    "marca": "Report",
-    "cantidad": 18,
-    "precio": 4.80
-    }
+  },
+  {
+    "codigo": "BOR-01",
+    "nombre": "Borrador de nata",
+    "marca": "Pelikan",
+    "cantidad": 60,
+    "precio": 0.25
+  },
+  {
+    "codigo": "REG-01",
+    "nombre": "Regla de 30 cm",
+    "marca": "Maped",
+    "cantidad": 45,
+    "precio": 0.75
+  },
+  {
+    "codigo": "RES-01",
+    "nombre": "Resaltador Amarillo",
+    "marca": "Stabilo",
+    "cantidad": 50,
+    "precio": 0.80
+  },
+  {
+    "codigo": "TIJ-01",
+    "nombre": "Tijeras Escolares",
+    "marca": "Maped",
+    "cantidad": 25,
+    "precio": 1.25
+  },
+  {
+    "codigo": "GOM-01",
+    "nombre": "Goma en Barra",
+    "marca": "Pritt",
+    "cantidad": 40,
+    "precio": 1.00
+  },
+  {
+    "codigo": "CAR-01",
+    "nombre": "Carpeta de Cartón",
+    "marca": "Artesco",
+    "cantidad": 30,
+    "precio": 0.50
+  }
 ]

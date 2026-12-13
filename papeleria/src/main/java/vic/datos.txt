@@ -1,0 +1,4 @@
+CUA01;Cuaderno;Norma;50;2.50
+ESF01;Esfero Azul;Bic;30;1.8
+LAP02;Lapiz HB;Castell;6;1.5
+

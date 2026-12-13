@@ -2,41 +2,52 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 
-public class Main {
+public class App {
     public static void main(String[] args) {
-        try
-        {
-        String nombreArchivo = "datos.txt";
+        try {
+            if (args.length != 2) {
+                System.out.println("Error: se requiere el nombre del archivo y su tipo");
+                return;
+            }
 
-        List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
+            String nombreArchivo = args[0];
+            String tipoArchivo = args[1].toUpperCase();
 
-        int contador = 0;
+            // Caso 1: archivo TXT
+            if (tipoArchivo.equals("TXT")) {
+                List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
 
-        for(String linea : datos ){
-            contador++;
+                int contador = 0;
 
-            String[] campos = linea.split(";");
+                for (String linea : datos) {
+                    contador++;
 
-            String codigo = campos [0];
-            String nombre = campos [1];
-            String laboratorio = campos [2];
-            int cantidad = Integer.parseInt(campos [3].trim());
-            double precio = Double.parseDouble(campos [4].trim());
+                    String[] campos = linea.split(";");
 
-            Medicina medicina = new Medicina (codigo, nombre, laboratorio, cantidad, precio);
+                    String codigo = campos[0];
+                    String nombre = campos[1];
+                    String laboratorio = campos[2];
 
-            System.out.println(" "+contador+" - " + 
-                                medicina.getCodigo() + ": " +
-                                medicina.getNombre() + " " +
-                                medicina.getLaboratorio () + " " +
-                                medicina.getCantidad() + " " + 
-                                medicina.getPrecio() ) ;
+                    Medicina medicina = new Medicina(codigo, nombre, laboratorio);
 
+                    System.out.println(" " + contador + " - " +
+                            medicina.getCodigo() + ": " +
+                            medicina.getNombre() + " " +
+                            medicina.getLaboratorio());
+                }
+            } else if (tipoArchivo.equals("JSON")) { //Caso 2: archivo JSON
+                String contenido = Files.readString(Path.of(nombreArchivo));
+                JsonArrayr datos = JsonParser.parseString(contenido).getAsJsonArray();
+
+                for(JsonElement fila : datos){
+                   JsonObject campos = fila.getAsJsonObject();
+                   System.out.println(" - "+ campos.get("codigo").getAsString());
+                }
+
+                System.out.println("Pendiente de implementacion.");
+            }
+        } catch (Exception e) {
+            System.out.println("Error al leer los datos del archivo: " + e.getMessage());
         }
-        }
-        catch(Exception e){
-            System.out.println("Error al leer los datos del archivo");
-        }
-        
     }
 }

@@ -1,0 +1,22 @@
+[
+  {
+    "codigo": "CUA-01",
+    "nombre": "Cuaderno Universitario 100 hojas",
+    "laboratorio": "Norma"
+  },
+  {
+    "codigo": "ESF-01",
+    "nombre": "Esfero Azul",
+    "laboratorio": "BIC"
+  },
+  {
+    "codigo": "LAP-01",
+    "nombre": "Lápiz HB",
+    "laboratorio": "Castell"
+  },
+  {
+    "codigo": "RES-01",
+    "nombre": "Resaltador Amarillo",
+    "laboratorio": "Stabilo"
+  }
+]

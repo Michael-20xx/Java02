@@ -1,1 +1,11 @@
-C:\Users\tefy_\ActividadClase\Java02\papeleria\src\main\java\vic\App.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\aplicacion\ConfiguracionFactory.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\aplicacion\MedicinaRepositorioFactory.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\App.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\dominio\Configuracion.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\dominio\Medicina.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\infraestructura\MedicinaRepositorio.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\infraestructura\MedicinaRepositorioJSON.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\infraestructura\MedicinaRepositorioTXT.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\presentacion\MedicinaConsola.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\presentacion\MedicinaHTML.java
+C:\Users\tefy_\OneDrive\Escritorio\ActividadClase\Java02\papeleria\src\main\java\vic\presentacion\MedicinaSalida.java

@@ -1,24 +1,24 @@
 package vic;
 
+import java.util.ArrayList;
 import java.util.List;
 import vic.aplicacion.ConfiguracionFactory;
 import vic.aplicacion.MedicinaRepositorioFactory;
+import vic.aplicacion.MedicinaSalidaFactory;
 import vic.dominio.Configuracion;
 import vic.dominio.Medicina;
 import vic.infraestructura.MedicinaRepositorio;
-import vic.presentacion.MedicinaHTML;
+import vic.presentacion.MedicinaSalida;
 
 public class App {
     public static void main(String[] args) {
         Configuracion config = ConfiguracionFactory.get();
-
         MedicinaRepositorio repo = MedicinaRepositorioFactory.get(
-            config.getTipoArchivo(),
-            config.getNombreArchivo()
-        );
+                config.getTipoArchivo(),
+                config.getNombreArchivo());
         List<Medicina> lista = repo.getAll();
 
-        MedicinaHTML html = new MedicinaHTML();
-        html.show(lista, config.getNombrePlantillaHTML(), config.getNombreArchivoHTML());
+        MedicinaSalida salida = MedicinaSalidaFactory.get(config.getTipoSalida());
+        salida.show(lista);
     }
 }

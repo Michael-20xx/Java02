@@ -9,13 +9,11 @@ import java.nio.file.Path;
 import vic.dominio.Configuracion;
 
 public class ConfiguracionFactory {
-
     public static Configuracion get() {
+        Configuracion config = new Configuracion();
         try {
             String contenido = Files.readString(Path.of("config.json"));
             JsonArray datos = JsonParser.parseString(contenido).getAsJsonArray();
-            Configuracion config = null;
-
             for (JsonElement elemento : datos) {
                 JsonObject campos = elemento.getAsJsonObject();
                 config = new Configuracion(
@@ -26,13 +24,10 @@ public class ConfiguracionFactory {
                     campos.get("nombrePlantillaHTML").getAsString()
                 );
             }
-
-            if (config == null) {
-                throw new RuntimeException("No hay configuración en el archivo JSON");
-            }
             return config;
         } catch (Exception e) {
-            throw new RuntimeException("Error al leer configuración: " + e.getMessage(), e);
+            String message = "Error al leer el archivo de configuración.";
+            throw new RuntimeException(message, e);
         }
     }
 }

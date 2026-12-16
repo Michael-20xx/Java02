@@ -7,6 +7,14 @@ public class Configuracion {
     private String nombreArchivoHTML;
     private String nombrePlantillaHTML;
 
+    public Configuracion() {
+        this.tipoArchivo = "";
+        this.nombreArchivo = "";
+        this.tipoSalida = "";
+        this.nombreArchivoHTML = "";
+        this.nombrePlantillaHTML = "";
+    }
+    
     public Configuracion(
         String tipoArchivo,
         String nombreArchivo,

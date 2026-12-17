@@ -1,4 +1,5 @@
 vic\App.class
+vic\presentacion\MedicinaVentana.class
 vic\presentacion\MedicinaSalida.class
 vic\infraestructura\MedicinaRepositorio.class
 vic\aplicacion\ConfiguracionFactory.class
